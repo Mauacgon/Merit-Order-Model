@@ -1,0 +1,29 @@
+allow-other: true
+
+logging:
+  type: syslog
+  level: log_debug
+
+components:
+  - libfuse
+  - attr_cache
+  - azstorage
+
+libfuse:
+  attribute-expiration-sec: 120
+  entry-expiration-sec: 120
+  negative-entry-expiration-sec: 240
+
+attr_cache:
+  timeout-sec: 7200
+
+# Create a file named azure-blobfuse-config.yaml in the same directory as this example
+# and replace the values below with your own.
+azstorage:
+  type: block
+  mode: sas
+  endpoint: https://sapzemweuddssilver01.blob.core.windows.net
+  account-name: sapzemweuddssilver01
+  container: silver-pdp-ds
+  sas: "?"
+

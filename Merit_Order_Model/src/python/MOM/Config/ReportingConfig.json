@@ -1,0 +1,94 @@
+{
+    "Daily": {
+        "outputType": "Daily",
+        "colNames": ["COAL", "GAS","CARBON"],
+    "nRows_list":"nDays",
+    "rangeDummy":"sim_range",
+    "rangeDummyExport":"sim_range",
+    "calculateAverage":"False" 
+},
+"Hourly": {
+        "outputType": "Hourly",
+        "colNames": ["POWERPRICES_NL"],
+    "nRows_list":"nDays*24",
+    "rangeDummy":"sim_range",
+    "rangeDummyExport":"sim_range",
+    "calculateAverage":"False" 
+},
+"WindModelInputs": {
+        "outputType": "Hourly",
+        "colNames": ["NL_CONSUMPTION", "NL_ONSHORE_WIND","NL_OFFSHORE_WIND","NL_SOLAR","NL_ONSHORE_WIND_ID","NL_OFFSHORE_WIND_ID","NL_SOLAR_ID","NL_CONSUMPTION_ID","DE_ONSHORE_WIND","DE_SOLAR","DE_ONSHORE_WIND_ID","DE_SOLAR_ID"],
+    "nRows_list":"nDays*24",
+    "rangeDummy":"sim_range",
+    "rangeDummyExport":"sim_range",
+    "calculateAverage":"False" 
+},
+"Calibration": {
+        "outputType": "Hourly",
+        "colNames": ["POWERPRICES_NL", "NL_GAS", "NL_ONSHORE_WIND"],
+    "nRows_list":"nDays*24",
+    "rangeDummy":"range(1,2)",
+    "rangeDummyExport":"range(1, 2)",
+    "calculateAverage":"False" 
+},
+"DailyAverage": {
+        "outputType": "Daily",
+        "colNames": ["EURDOL", "COAL", "GAS", "CARBON", "NL_CAP_NUCLEAR", "NL_CAP_COAL", "NL_CAP_GAS"],
+    "nRows_list":"nDays",
+    "rangeDummy":"sim_range",
+    "rangeDummyExport":"range(1, 2)",
+    "calculateAverage":"True" 
+},
+"HourlyAverage": {
+        "outputType": "Hourly",
+        "colNames": ["POWERPRICES_NL", "POWERPRICES_DE", "POWERPRICES_FR", "POWERPRICES_BE", "FLOW_NLDE", "FLOW_NLBE", "FLOW_NLGB", "FLOW_NLNO","FLOW_NLDK", "NL_CONSUMPTION", "NL_NUCLEAR", "NL_COAL", "NL_GAS", "NL_ONSHORE_WIND", "NL_OFFSHORE_WIND", "NL_SOLAR", "NL_CHP"],
+    "nRows_list":"nDays*24",
+    "rangeDummy":"sim_range",
+    "rangeDummyExport":"range(1, 2)",
+    "calculateAverage":"True" 
+},
+"AuctionResults": {
+        "outputType": "AuctionResult",
+        "colNames": ["AUCTRES_SYM","AUC_VOL_DOWN"],
+    "nRows_list":"nDays*24",
+    "rangeDummy":"sim_range",
+    "rangeDummyExport":"sim_range",
+    "calculateAverage":"False" 
+},
+"Location Spreads": {
+        "outputType": "Hourly",
+        "colNames": ["POWERPRICES_DE","POWERPRICES_BE","POWERPRICES_GB", "POWERPRICES_NO", "POWERPRICES_DK","POWERPRICES_FR"],
+    "nRows_list":"nDays*24",
+    "rangeDummy":"sim_range",
+    "rangeDummyExport":"sim_range",
+    "calculateAverage":"False" 
+},
+"DailyMonthlyReport": {
+        "outputType": "Daily",
+        "colNames": "None",
+    "nRows_list":"nDays",
+    "rangeDummy":"sim_range",
+    "rangeDummyExport":"sim_range",
+    "calculateAverage":"False" 
+},
+"MonthlyReport": {
+        "outputType": "Hourly",
+        "colNames": "None",
+    "nRows_list":"nDays*24",
+    "rangeDummy":"sim_range",
+    "rangeDummyExport":"sim_range",
+    "calculateAverage":"False" 
+},
+"HourlyReport": {
+        "outputType": "PriceCurves",
+        "colNames": "None",
+    "nRows_list":"None",
+    "rangeDummy":"range(1)",
+    "rangeDummyExport":"range(1, 2)",
+    "calculateAverage":"False" 
+},
+"fileFormat": {
+        "readFormat":"csv",
+        "writeFormat":"csv"
+    }
+}

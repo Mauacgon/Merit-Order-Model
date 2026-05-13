@@ -1,0 +1,33 @@
+# Define baseload price difference forecast horizons and the 75th percentile thresholds
+BASE_HORIZON_AND_THRESHOLDS:
+  D:
+    [1, [1.20]]
+  W:
+    [1, [1.20]]
+  M:
+    [3, [0.75, 0.75, 0.75]]
+  Q:
+    [4, [0.75, 0.75, 0.75, 0.75]]
+  Y:
+    [3, [0.75, 0.75, 0.75]]
+
+
+# Define peakload price difference forecast horizons and the 75th percentile thresholds
+PEAK_HORIZON_AND_THRESHOLDS:
+  D:
+    [1, [2.25]]
+  W:
+    [1, [2.25]]
+  M:
+    [3, [1, 1, 1]]
+  Q:
+    [4, [1, 1, 1, 1]]
+  Y:
+    [3, [0.75, 0.75, 0.75]]
+
+
+# Specify emails that need to receive the BS30 REMIT email message
+EMAIL_LIST:
+  - akaijser@pzem.nl
+
+  

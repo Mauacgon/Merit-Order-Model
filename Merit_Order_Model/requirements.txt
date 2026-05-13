@@ -1,0 +1,13 @@
+pandas==1.2.4
+numpy==1.23.4
+numba==0.56.3
+joblib==1.0.1
+xlrd==2.0.1
+openpyxl==3.0.10
+pyyaml==6.0
+pyxlsb==1.0.10
+scipy==1.10.0
+polars==0.16.14
+mat4py==0.5.0
+numpy_financial==1.0.0
+pyarrow==4.0.0
